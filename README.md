@@ -2,6 +2,9 @@
 
 [![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
+![Live rank](https://make.fun/badge/tiny-checkers-01-run-20261201/seftg/tiny-checkers/rank.svg)
+![Reward](https://make.fun/badge/tiny-checkers-01-run-20261201/seftg/tiny-checkers/reward.svg)
+
 A checkers engine (8x8 English draughts) in a single Python file of at most
 4,096 bytes: negamax alpha-beta search with a transposition table, capture
 extensions, piece-square evaluation and a fixed node budget per move, so
