@@ -54,7 +54,7 @@ def ev(b,s):
  t=0
  for i in range(32):
   p=b[i]
-  if p:t+=(100 if abs(p)==1 else 285)*(1 if p>0 else -1)+(TM[i] if p==1 else -TM[31-i] if p==-1 else TK[i] if p==2 else -TK[31-i])
+  if p:t+=(100 if abs(p)==1 else 300)*(1 if p>0 else -1)+(TM[i] if p==1 else -TM[31-i] if p==-1 else TK[i] if p==2 else -TK[31-i])
  return t*s
 def search(b,s,dep,al,be,ply):
  ND[0]+=1
@@ -84,7 +84,7 @@ def choose(position,legal):
   path=[sq_i(lm[i:i+2]) for i in range(0,len(lm),2)]
   roots.append((lm,apply(b,path,s)))
  if len(roots)==1:return roots[0][0]
- best=roots[0][0];ND[0]=0;ND[1]=16000;dep=3
+ best=roots[0][0];ND[0]=0;ND[1]=18000;dep=3
  try:
   while dep<=17:
    cur,bv=best,-INF
